@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WS Construções</title>
+<style>
+body{margin:0;font-family:Arial;background:#111;color:#fff}
+header{background:linear-gradient(90deg,#111,#6e6e6e);padding:25px;text-align:center}
+h1{color:#d4af37;margin:0}
+section{padding:20px}
+.card{background:#222;border:1px solid #d4af37;border-radius:10px;padding:15px;margin:15px 0}
+button{background:#d4af37;color:#111;border:none;padding:12px 18px;border-radius:8px;font-weight:bold}
+input{width:100%;padding:10px;margin:8px 0}
+footer{text-align:center;padding:15px;background:#1a1a1a}
+</style>
+</head>
+<body>
+<header>
+<h1>WS Construções</h1>
+<p>Realizando sonhos, dia após dia.</p>
+</header>
+
+<section>
+<div class="card">
+<h2>Serviços</h2>
+<ul>
+<li>Reformas</li>
+<li>Construções</li>
+<li>Pintura</li>
+<li>Acabamentos</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Solicite um orçamento</h2>
+<p>WhatsApp: (81) 98345-8695</p>
+<button onclick="window.open('https://wa.me/5581983458695','_blank')">Falar no WhatsApp</button>
+</div>
+
+<div class="card">
+<h2>Área do Administrador</h2>
+<input id="u" placeholder="Usuário">
+<input id="p" type="password" placeholder="Senha">
+<button onclick="login()">Entrar</button>
+<p id="msg"></p>
+</div>
+
+<div class="card">
+<h2>Galeria</h2>
+<input type="file" multiple accept="image/*,video/*">
+<p>Selecione fotos e vídeos de antes e depois.</p>
+</div>
+
+<div class="card">
+<h2>Endereço</h2>
+<p>Rua Vicente da Silva, 52</p>
+</div>
+</section>
+
+<footer>© WS Construções</footer>
+
+<script>
+const usuario="admin";
+const senha="123456";
+function login(){
+ let u=document.getElementById('u').value;
+ let p=document.getElementById('p').value;
+ document.getElementById('msg').textContent=
+ (u===usuario&&p===senha)?"Login realizado!":"Usuário ou senha incorretos.";
+}
+</script>
+</body>
+</html>
